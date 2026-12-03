@@ -1,0 +1,24 @@
+# Python-Cache und kompilierte Dateien
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtuelle Umgebungen
+.venv/
+venv/
+env/
+
+# IDE- und Editor-Einstellungen
+.idea/
+.vscode/
+*.iml
+
+# Lokale Anwendungsdaten (persönlicher Studienstand)
+Dashboard.json
+
+# Betriebssystem-Dateien
+.DS_Store
+Thumbs.db
+
+# Alle lokalen JSON-Dateien
+*.json
