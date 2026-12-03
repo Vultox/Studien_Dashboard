@@ -46,7 +46,7 @@ Beim ersten Start wird automatisch die Ersteinrichtung geöffnet:
 
 1. Beliebigen Namen, Matrikelnummer und E-Mail-Adresse eingeben .
 2.  Abfrage mit `j` bestätigen, Studiengangsnamen und Startdatum eingeben. Die vorgeschlagenen Standardwerte lassen sich direkt mit **Enter** übernehmen.
-3.  Im Hauptmenü **`1` (Module verwalten) → `1` (Modul hinzufügen)** wählen, Modulnamen eingeben, `5` ECTS mit **Enter** bestätigen und Prüfungsart auswählen. Über **`2` (Modul bearbeiten) → `3` (Als Bestanden markieren)** aktualisiert sich der Fortschritt im Dashboard.
+3.  Im Hauptmenü **`1` (Module verwalten) → `1` (Modul hinzufügen)** wählen, Modulnamen eingeben, 5 ECTS mit **Enter** bestätigen und Prüfungsart auswählen. Über **`2` (Modul bearbeiten) → `3` (Als Bestanden markieren)** aktualisiert sich der Fortschritt im Dashboard.
 4.  Anwendung mit **`0`** beenden und erneut starten – der Studienstand wird automatisch aus der erzeugten Datei `Dashboard.json` geladen.
 
 ---
