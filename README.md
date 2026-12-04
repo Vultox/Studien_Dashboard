@@ -4,15 +4,16 @@
 
 Ein konsolenbasiertes Studien-Dashboard in Python zur Verwaltung des eigenen Studiengangs mit vollem Fokus auf das richtige pacing im Fernstudium.
 
-![img.png](img.png)
+<img width="1081" height="913" alt="{B84A96ED-E8AC-4E5B-9A70-8AB77B156D07}" src="https://github.com/user-attachments/assets/1e71025d-46dd-41a8-bad5-d9afebbb047f" />
+
 ___________________________________Screenshot aus CMD des Dashboards_ _____________________________
 
 ## Systemvoraussetzungen
 
 - **Betriebssystem:** Windows 10 / 11 (auch unter macOS und Linux lauffähig)
-- **Python:** Version **3.14.7 oder neuer** (inkl. `pip`)
-- **IDE**: empfohlen wird das Programm _Pycharm_ 
-(Download:([HIER](https://www.jetbrains.com/de-de/pycharm/download/)))
+- **Python:** Version **3.11 (getestet mit 3.14.7) oder neuer** (inkl. `pip`)
+- **IDE**: empfohlen wird das Programm _PyCharm_ 
+(Download: ([HIER](https://www.jetbrains.com/de-de/pycharm/download/)))
 - **Externe Bibliothek:** `rich` (in `requirements.txt` hinterlegt)
 
 
