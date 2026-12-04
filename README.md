@@ -33,7 +33,6 @@ Für einen sofortigen Test ohne manuelle Einrichtung:
    - *Hinweis:* Falls Windows SmartScreen beim ersten Start nachfragt, auf **Weitere Informationen → Trotzdem ausführen** klicken.
 2. Das Skript erstellt beim ersten Aufruf automatisch eine virtuelle Umgebung (`.venv`), installiert `rich` und startet direkt die Ersteinrichtung des Dashboards (`main.py`).
 
-Hinweis: Sobald das Profil angelegt wurde, wird eine Json Datei erstellt, die als "Save-Datei" im Haupt-Archiv liegt (Dashboard.json)
 > [!Important]
 > Sobald das Profil angelegt wurde, wird eine Json Datei erstellt, die als "Save-Datei" im Haupt-Archiv liegt (Dashboard.json)
 ---
