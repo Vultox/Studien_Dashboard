@@ -2,16 +2,20 @@
 
 **GitHub-Repository:** (https://github.com/Vultox/Studien_Dashboard.git)
 
-Konsolenbasiertes Studien-Dashboard in Python zur Verwaltung von Studiengang, Semestern, Modulen und ECTS-Zielen mit automatischer JSON-Speicherung.
+Ein konsolenbasiertes Studien-Dashboard in Python zur Verwaltung des eigenen Studiengangs mit vollem Fokus auf das richtige pacing im Fernstudium.
+
+![img.png](img.png)
+___________________________________Screenshot aus CMD des Dashboards_ _____________________________
 
 ## Systemvoraussetzungen
 
 - **Betriebssystem:** Windows 10 / 11 (auch unter macOS und Linux lauffähig)
-- **Python:** Version **3.10 oder neuer** (inkl. `pip`)
+- **Python:** Version **3.14.7 oder neuer** (inkl. `pip`)
+- **IDE**: empfohlen wird das Programm _Pycharm_ 
+(Download:([HIER](https://www.jetbrains.com/de-de/pycharm/download/)))
 - **Externe Bibliothek:** `rich` (in `requirements.txt` hinterlegt)
-- **Optional zum Analysieren & Ausführen:** PyCharm (Community oder Professional) oder jede andere Python-IDE
 
----
+
 
 ## Projekt herunterladen
 
@@ -26,8 +30,11 @@ Für einen sofortigen Test ohne manuelle Einrichtung:
 
 1. Im entpackten Projektordner die Datei **`start.bat`** per **Doppelklick** starten.
    - *Hinweis:* Falls Windows SmartScreen beim ersten Start nachfragt, auf **Weitere Informationen → Trotzdem ausführen** klicken.
-2. Das Skript erstellt beim ersten Aufruf automatisch eine virtuelle Umgebung (`.venv`), installiert `rich` und startet direkt das Dashboard (`main.py`).
+2. Das Skript erstellt beim ersten Aufruf automatisch eine virtuelle Umgebung (`.venv`), installiert `rich` und startet direkt die Ersteinrichtung des Dashboards (`main.py`).
 
+Hinweis: Sobald das Profil angelegt wurde, wird eine Json Datei erstellt, die als "Save-Datei" im Haupt-Archiv liegt (Dashboard.json)
+> [!Important]
+> Sobald das Profil angelegt wurde, wird eine Json Datei erstellt, die als "Save-Datei" im Haupt-Archiv liegt (Dashboard.json)
 ---
 
 ## Startoption B: Projekt in PyCharm öffnen
@@ -35,7 +42,9 @@ Für einen sofortigen Test ohne manuelle Einrichtung:
 1. **PyCharm** öffnen (falls noch nicht vorhanden: kostenlose *PyCharm Community Edition* von JetBrains installieren).
 2. Über **File → Open** den entpackten Ordner `Studien_Dashboard` auswählen.
 3. PyCharm erkennt die `requirements.txt` automatisch und bietet oben rechts oder per Pop-up an, eine virtuelle Umgebung (`.venv`) einzurichten und `rich` zu installieren – dies mit **OK / Install** bestätigen.
-4. **Wichtig für die Konsolenausgabe:** Oben rechts neben dem Play-Button auf die Run-Konfiguration klicken → **Edit Configurations... → Modify options → Emulate terminal in output console** aktivieren (damit Farben und Bildschirmaktualisierungen in PyCharm sauber dargestellt werden).
+> [!NOTE]
+> **Wichtig für die Konsolenausgabe:** Oben rechts neben dem Play-Button auf die Run-Konfiguration klicken → **Edit Configurations... → Modify options → Emulate terminal in output console** aktivieren (damit Farben und Bildschirmaktualisierungen in PyCharm sauber dargestellt werden).
+
 5. Die Datei **`main.py`** öffnen und über den grünen **Run-Button** starten.
 
 ---
